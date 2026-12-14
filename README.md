@@ -1,6 +1,6 @@
 # Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents
 
-[![GitHub stars](https://img.shields.io/github/stars/HKUST-KnowComp/MLEvolver?style=for-the-badge&logo=github&logoColor=white&color=a29bfe&label=stars)](https://github.com/HKUST-KnowComp/MLEvolver)
+[![GitHub stars](https://img.shields.io/github/stars/HKUST-KnowComp/MLEvolver?style=for-the-badge&logo=github&logoColor=white&color=a29bfe&label=GitHub%20stars)](https://github.com/HKUST-KnowComp/MLEvolver)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.28244-74b9ff?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.28244)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-0984e3?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FHKUST-KnowComp%2FMLEvolver&label=visitors&countColor=%23263759&style=for-the-badge&labelStyle=upper)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2FHKUST-KnowComp%2FMLEvolver)
