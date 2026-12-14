@@ -1,0 +1,6 @@
+name: mlevolver
+context: folding
+deletion: true
+deletion_threshold: 20
+iterations: 100
+seed: false

@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlevolver"
+version = "0.1.0"
+description = "An autoresearch harness for comparing context and skill policies on KernelBench and MLE-Bench"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "licenses/*-LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=2,<3",
+    "httpx",
+    "tiktoken>=0.11",
+    "python-dotenv>=1",
+    "pyyaml>=6",
+    "tomli>=2; python_version < \"3.11\"",
+]
+
+[project.optional-dependencies]
+kernelbench = [
+    "torch==2.11.0",
+    "numpy",
+    "ninja",
+    "setuptools",
+    "einops>=0.8",
+]
+mlebench = [
+    "pandas>=2",
+    "numpy>=1.24",
+    "scikit-learn>=1.4",
+    "scipy>=1.11",
+    "tqdm>=4.66",
+    "py7zr>=1.1",
+    "kaggle>=1.6",
+    "pillow",
+    "tensorflow>=2.16",
+    "lightgbm",
+    "xgboost",
+    "catboost",
+    "torch",
+    "transformers",
+    "sentence-transformers",
+    "opencv-python-headless",
+    "nltk",
+]
+
+[project.scripts]
+mlevolver = "mlevolver.cli:main"
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128", marker = "sys_platform == 'linux'" }
+
+[tool.setuptools.packages.find]
+include = ["mlevolver*", "mlebench*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"mlevolver.benchmarks.kernelbench" = ["data/**/*"]
+"mlevolver.benchmarks.mlebench" = ["data/**/*"]
+"mlebench.competitions" = ["**/*"]

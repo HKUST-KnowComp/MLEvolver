@@ -1,0 +1,4 @@
+name: merging
+context: truncation
+merging: true
+similarity_threshold: 0.8

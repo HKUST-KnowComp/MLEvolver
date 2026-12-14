@@ -1,0 +1,4 @@
+name: deletion
+context: truncation
+deletion: true
+deletion_threshold: 5
