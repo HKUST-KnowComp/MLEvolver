@@ -5,11 +5,15 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-0984e3?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FHKUST-KnowComp%2FMLEvolver&label=visitors&countColor=%23263759&style=for-the-badge&labelStyle=upper)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2FHKUST-KnowComp%2FMLEvolver)
 
+<div align="center">
+  
 ### 🧠 Can AI agents become better researchers through their own experience?
 
 **KernelBench Level 3 (50 problems) • MLE-Bench Lite (22 competitions) • 100 attempts per task to evolve**
 
 ✨Revealing what an autoresearch agent should remember, retrieve, or forget after dozens of experiments✨
+
+</div>
 
 ## 🚀 **TL;DR**
 
@@ -38,9 +42,13 @@ Long-horizon autoresearch matters for solving a wide range of scientific tasks. 
 
 ## Framework
 
-![Framework](docs/figures/mlevolver-overview.png)   
-
-*Quick Overview of MLEvolver.*
+<div align="center">
+  <figure>
+    <img src="docs/figures/mlevolver-overview.png" alt="Framework" style="max-width: 100%; height: auto;">
+    <br>
+    <figcaption><em>Quick Overview of MLEvolver.</em></figcaption>
+  </figure>
+</div>
 
 ## 🔥 **News**
 
